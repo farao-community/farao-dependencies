@@ -12,7 +12,7 @@
 
     <artifactId>farao-dependencies</artifactId>
     <packaging>pom</packaging>
-    <version>1.51.0</version>
+    <version>1.51.1-CELTIC-SNAPSHOT</version>
 
     <name>FARAO dependencies</name>
     <description>Dependencies management for FARAO related projects</description>
@@ -26,8 +26,8 @@
 
     <properties>
         <!-- Business projects version -->
-        <powsybl.open-rao.version>7.5.0</powsybl.open-rao.version>
-        <powsybl.core.version>7.4.2</powsybl.core.version>
+        <powsybl.open-rao.version>7.5.1-CELTIC-SNAPSHOT</powsybl.open-rao.version>
+        <powsybl.core.version>7.4.3-CELTIC-SNAPSHOT</powsybl.core.version>
         <powsybl.entsoe.version>3.4.0</powsybl.entsoe.version>
         <powsybl.open-loadflow.version>2.4.0</powsybl.open-loadflow.version>
     </properties>
@@ -313,6 +313,11 @@
             <dependency>
                 <groupId>com.powsybl</groupId>
                 <artifactId>powsybl-iidm-converter-api</artifactId>
+                <version>${powsybl.core.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.powsybl</groupId>
+                <artifactId>powsybl-iidm-reducer</artifactId>
                 <version>${powsybl.core.version}</version>
             </dependency>
             <dependency>
