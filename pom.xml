@@ -12,7 +12,7 @@
 
     <artifactId>farao-dependencies</artifactId>
     <packaging>pom</packaging>
-    <version>1.51.1-CE-SNAPSHOT-261209-1715</version>
+    <version>1.52.1-CE-SNAPSHOT-261218-1650</version>
 
     <name>FARAO dependencies</name>
     <description>Dependencies management for FARAO related projects</description>
@@ -26,10 +26,10 @@
 
     <properties>
         <!-- Business projects version -->
-        <powsybl.open-rao.version>7.5.2-CELTIC-SNAPSHOT-261209-1715</powsybl.open-rao.version>
-        <powsybl.core.version>7.4.3-CELTIC-SNAPSHOT-261123</powsybl.core.version>
-        <powsybl.entsoe.version>3.4.0</powsybl.entsoe.version>
-        <powsybl.open-loadflow.version>2.4.0</powsybl.open-loadflow.version>
+        <powsybl.open-rao.version>7.6.2-CE-SNAPSHOT-261218</powsybl.open-rao.version>
+        <powsybl.core.version>7.5.1</powsybl.core.version>
+        <powsybl.entsoe.version>3.5.0</powsybl.entsoe.version>
+        <powsybl.network-analysis.version>3.0.1</powsybl.network-analysis.version>
     </properties>
 
     <dependencyManagement>
@@ -127,6 +127,16 @@
             <dependency>
                 <groupId>com.powsybl</groupId>
                 <artifactId>open-rao-glsk-virtual-hubs</artifactId>
+                <version>${powsybl.open-rao.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.powsybl</groupId>
+                <artifactId>open-rao-rao-result-impl</artifactId>
+                <version>${powsybl.open-rao.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.powsybl</groupId>
+                <artifactId>open-rao-rao-impl</artifactId>
                 <version>${powsybl.open-rao.version}</version>
             </dependency>
             <dependency>
@@ -333,7 +343,7 @@
             <dependency>
                 <groupId>com.powsybl</groupId>
                 <artifactId>powsybl-open-loadflow</artifactId>
-                <version>${powsybl.open-loadflow.version}</version>
+                <version>${powsybl.network-analysis.version}</version>
             </dependency>
             <dependency>
                 <groupId>com.powsybl</groupId>
